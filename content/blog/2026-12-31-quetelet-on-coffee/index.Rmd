@@ -6,7 +6,6 @@ slug: quetelet-on-coffee
 categories: []
 tags: []
 description: 'Photographing Quetelet rings and a corona in the mist above hot water.'
-draft: true
 output:
   blogdown::html_page:
     toc: false
