@@ -1,0 +1,62 @@
+---
+title: 'Quetelet on Coffee'
+author: ~
+date: '2026-12-31'
+slug: quetelet-on-coffee
+categories: []
+tags: []
+description: 'Photographing Quetelet rings and a corona in the mist above hot water.'
+output:
+  blogdown::html_page:
+    toc: false
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  warning = FALSE, message = FALSE,
+  results = "show", cache = FALSE, autodep = FALSE, error = TRUE,
+  echo = FALSE, fig.path = "figure-html/"
+)
+```
+
+My quest to photograph optical phenomena has brought me back to Quetelet rings.
+
+![](fringes-1127.jpg)
+
+In my [previous blog post][quetelet-rings], I created a beamsplitter setup
+to photograph [Quetelet rings][instagram-quetelet] in Newton's
+[dusty mirror][dusty-mirror] experiment.
+
+But after exploring these sources ([Suhr and Schlichting][fig-3],
+[Xia et al.][iridescence]), I discovered I could also observe them on the
+[hovering][microdroplets] mist droplets from a mug of coffee.
+
+I've already experimented with these [before][instagram-coffee], after
+discovering them on <https://farbeinf.de/static_html/strange.html#tea>.
+
+![](coffee-1617.jpg)
+
+![](coffee-1701.jpg)
+
+With a low-angle light source, beautiful, fleeting colors appear on the
+mist droplets.
+
+And after reading [this paper][fig-4], I found that slightly tweaking the
+angle *and* focusing on the reflection of the light source rather than the
+droplets revealed a corona and Quetelet rings.
+
+![](reflection-1115.jpg)
+
+With the same angle, but focusing on the mist, you can see the streaking
+color patterns on the droplets, and the light source itself has a small corona.
+
+![](mist-1146.jpg)
+
+[quetelet-rings]: https://timmastny.com/blog/quetelet-rings/
+[instagram-quetelet]: https://www.instagram.com/p/DS6W403Dr3h/?img_index=1
+[dusty-mirror]: https://en.wikipedia.org/wiki/Quetelet_rings
+[fig-3]: https://hjschlichting.wordpress.com/wp-content/uploads/2009/09/456-quetelets-fringes.pdf#page=2
+[iridescence]: https://diglib.eg.org/items/0b8ef9e9-f115-4c02-b349-34de733f3b55
+[instagram-coffee]: https://www.instagram.com/p/DSQQ6ANEi0r/?img_index=1
+[microdroplets]: https://arxiv.org/abs/1501.00523
+[fig-4]: https://hjschlichting.wordpress.com/wp-content/uploads/2009/09/456-quetelets-fringes.pdf#page=3
