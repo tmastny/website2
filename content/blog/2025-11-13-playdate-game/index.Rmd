@@ -94,7 +94,7 @@ would get tighter.
 
 I think the idea is solid, but I wasn't motivated to 
 tinker and iterate. I had more fun making tooling to design levels by customizing placement,
-stations, and ingredients that actually making the levels.
+stations, and ingredients than actually making the levels.
 
 ```{r fig.cap="Developers could tag the level with zones and ingredients", fig.align='center'}
 knitr::include_graphics("placement-tooling.png")
